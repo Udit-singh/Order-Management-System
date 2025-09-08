@@ -1,0 +1,14 @@
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/service/OrderService.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/repo/OrderFinalizationJobRepository.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/controller/CustomerController.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/model/OrderFinalizationJob.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/repo/OrderRepository.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/model/OrderItem.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/OrderManagementApplication.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/model/Order.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/controller/OrderController.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/model/Customer.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/repo/OrderItemRepository.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/repo/CustomerRepository.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/service/OrderFinalizer.java
+/Users/uditsingh/Downloads/order-management-system/src/main/java/com/example/ordermanagement/dto/CreateOrderRequest.java
